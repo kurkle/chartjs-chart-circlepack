@@ -2,7 +2,7 @@
 
 ## Commits and releases
 
-- Commits follow Conventional Commits. `fix`, `feat`, `perf` and `revert` publish a release, so use them only when what consumers get changes: `dist`, or a field of `package.json` that affects installing or loading the package, such as `peerDependencies`, `exports`, `main`, `module`, `types`, `unpkg` or `jsdelivr`. Otherwise, including for development-only changes to `package.json` such as to `devDependencies` and `scripts`, use `test`, `docs`, `chore`, `refactor`, `ci` or `build`.
+- Commits follow Conventional Commits. `fix`, `feat`, `perf` and `revert` publish a release, so use them only when what consumers get changes: `dist`, or a field of `package.json` that affects installing or loading the package, such as `peerDependencies`, `exports`, `main`, `module`, `types`, `unpkg` or `jsdelivr`. Otherwise, including for development-only changes to `package.json` such as to `devDependencies` and `scripts`, use `test`, `docs`, `chore`, `refactor`, `ci` or `build`. A `revert:` commit must keep the line `This reverts commit <hash>.` in its body to publish a release, and takes no scope, because `revert(scope):` does not publish one either.
 - Pull requests are merged by rebase, so every commit message reaches `main` and counts towards the release. Make no "address review" commits; amend instead.
 - Make a breaking change only when the issue asks for it, because it publishes a major release, and mark it with `!` and a `BREAKING CHANGE:` footer.
 - Never write a bare `#123` in a commit body, because it links and notifies from every commit that carries it; write the full URL. `Closes #123` goes in the pull request body only.
